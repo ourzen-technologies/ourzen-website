@@ -1,0 +1,21 @@
+# OURZEN Technologies
+
+> Technology that moves businesses forward.
+
+OURZEN Technologies is a software engineering and SaaS company providing custom digital solutions and its own business software products.
+
+## Primary Services
+- Website Development: Fast, SEO-ready corporate websites and digital platforms.
+- Web Application Development: Scalable SaaS portals, dashboards, and internal tools.
+- Mobile App Development: Reliable iOS and Android applications.
+- Custom Software Development: Bespoke software tailored to business workflows with 100% IP ownership.
+- Business Process Automation: Connecting billing, inventory, HR, and reporting.
+- API & System Integration: Secure REST and webhook integrations.
+
+## SaaS Products
+- OURZEN POS: Point of Sale, order & invoice management, and real-time operational visibility.
+- OURZEN Payroll: Employee records, automated payroll processing, salary structures, payslips, and attendance tracking.
+
+## Contact
+- Email: info@ourzen.in
+- Website: https://www.ourzen.in/
