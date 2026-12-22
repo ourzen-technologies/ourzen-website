@@ -80,10 +80,6 @@ export const metadata: Metadata = {
       "Website development, mobile apps, custom software, SaaS development, OURZEN POS, and OURZEN Payroll.",
     images: ["/images/ourzen-logo.jpg"],
   },
-  icons: {
-    icon: "/images/ourzen-logo.jpg",
-    apple: "/images/ourzen-logo.jpg",
-  },
 };
 
 export default function RootLayout({
