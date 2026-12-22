@@ -69,9 +69,9 @@ export default function CaseStudiesPage() {
                 <div className="flex flex-col justify-between rounded-xl bg-[#F3F6FA] p-6 lg:col-span-4">
                   <div>
                     <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
-                      Measured Outcome
+                      Workflow Status
                     </p>
-                    <p className="mt-2 font-display text-lg font-bold text-[#082653]">
+                    <p className="mt-2 text-sm font-medium text-[#082653]">
                       {cs.outcome}
                     </p>
                   </div>

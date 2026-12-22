@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
@@ -10,72 +10,123 @@ import { navGroups } from "@/lib/site-data";
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMobileGroup, setOpenMobileGroup] = useState<string | null>(null);
+  const [openDesktopGroup, setOpenDesktopGroup] = useState<string | null>(null);
+  const navRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    function handleOutsideClick(e: MouseEvent) {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) {
+        setOpenDesktopGroup(null);
+      }
+    }
+    function handleEscape(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        setOpenDesktopGroup(null);
+        setMobileOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleOutsideClick);
+    document.addEventListener("keydown", handleEscape);
+    return () => {
+      document.removeEventListener("mousedown", handleOutsideClick);
+      document.removeEventListener("keydown", handleEscape);
+    };
+  }, []);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-3">
+        <Link href="/" className="flex shrink-0 items-center">
           <Image
-            src="/images/ourzen-logo.jpg"
+            src="/images/ourzen-brand-logo.png"
             alt="OURZEN Technologies Logo"
-            width={150}
-            height={44}
-            className="h-11 w-auto object-contain"
+            width={220}
+            height={92}
+            className="h-12 w-auto object-contain"
             priority
           />
         </Link>
 
-        {/* Desktop 6-category navigation */}
-        <nav className="hidden lg:flex items-center gap-1" aria-label="Primary">
-          {navGroups.map((group) => (
-            <div key={group.label} className="group relative">
-              <Link
-                href={group.href}
-                className="inline-flex items-center gap-1 rounded-lg px-3.5 py-2 text-sm font-semibold text-[#082653] transition-colors hover:bg-[#F3F6FA] hover:text-[#FF6B00]"
-              >
-                {group.label}
-                {group.items && (
-                  <ChevronDown className="h-3.5 w-3.5 text-slate-400 transition-transform group-hover:rotate-180 group-hover:text-[#FF6B00]" />
+        {/* Desktop 6-category navigation (click, keyboard & hover accessible) */}
+        <nav ref={navRef} className="hidden lg:flex items-center gap-1" aria-label="Primary">
+          {navGroups.map((group) => {
+            const isOpen = openDesktopGroup === group.label;
+            return (
+              <div key={group.label} className="relative">
+                {group.items ? (
+                  <button
+                    type="button"
+                    aria-haspopup="true"
+                    aria-expanded={isOpen}
+                    onClick={() => setOpenDesktopGroup(isOpen ? null : group.label)}
+                    className={`inline-flex items-center gap-1 rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors cursor-pointer ${
+                      isOpen
+                        ? "bg-[#F3F6FA] text-[#FF6B00]"
+                        : "text-[#082653] hover:bg-[#F3F6FA] hover:text-[#FF6B00]"
+                    }`}
+                  >
+                    {group.label}
+                    <ChevronDown
+                      className={`h-3.5 w-3.5 transition-transform ${
+                        isOpen ? "rotate-180 text-[#FF6B00]" : "text-slate-400"
+                      }`}
+                    />
+                  </button>
+                ) : (
+                  <Link
+                    href={group.href}
+                    className="inline-flex items-center gap-1 rounded-lg px-3.5 py-2 text-sm font-semibold text-[#082653] transition-colors hover:bg-[#F3F6FA] hover:text-[#FF6B00]"
+                  >
+                    {group.label}
+                  </Link>
                 )}
-              </Link>
 
-              {group.items && (
-                <div className="invisible absolute left-0 top-full w-72 pt-2 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                  <div className="rounded-xl border border-slate-200/90 bg-white p-2 shadow-xl shadow-[#082653]/10">
-                    {group.items.map((item) => (
+                {group.items && isOpen && (
+                  <div className="absolute left-0 top-full z-50 w-72 pt-2">
+                    <div className="rounded-xl border border-slate-200/90 bg-white p-2 shadow-xl shadow-[#082653]/10">
                       <Link
-                        key={item.href + item.label}
-                        href={item.href}
-                        className="block rounded-lg px-3.5 py-2.5 transition-colors hover:bg-[#F3F6FA]"
+                        href={group.href}
+                        onClick={() => setOpenDesktopGroup(null)}
+                        className="mb-1 block border-b border-slate-100 px-3.5 py-2 text-xs font-bold uppercase tracking-wider text-[#FF6B00] hover:bg-[#F3F6FA] rounded-t-lg"
                       >
-                        <p className="text-sm font-semibold text-[#082653]">
-                          {item.label}
-                        </p>
-                        {item.desc && (
-                          <p className="mt-0.5 text-xs text-[#64748B]">
-                            {item.desc}
-                          </p>
-                        )}
+                        {group.label} Overview →
                       </Link>
-                    ))}
+                      {group.items.map((item) => (
+                        <Link
+                          key={item.href + item.label}
+                          href={item.href}
+                          onClick={() => setOpenDesktopGroup(null)}
+                          className="block rounded-lg px-3.5 py-2.5 transition-colors hover:bg-[#F3F6FA]"
+                        >
+                          <p className="text-sm font-semibold text-[#082653]">
+                            {item.label}
+                          </p>
+                          {item.desc && (
+                            <p className="mt-0.5 text-xs text-[#64748B]">
+                              {item.desc}
+                            </p>
+                          )}
+                        </Link>
+                      ))}
+                    </div>
                   </div>
-                </div>
-              )}
-            </div>
-          ))}
+                )}
+              </div>
+            );
+          })}
         </nav>
 
         <div className="flex items-center gap-3">
           <Link href="/contact" className="hidden sm:inline-block">
             <Button variant="primary" size="sm">
-              Contact Us
+              Let&apos;s Talk
               <ArrowRight className="h-4 w-4" />
             </Button>
           </Link>
 
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-[#082653] lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-[#082653] lg:hidden cursor-pointer"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
@@ -107,7 +158,7 @@ export function Navbar() {
                         onClick={() =>
                           setOpenMobileGroup(isExpanded ? null : group.label)
                         }
-                        className="p-2 text-slate-500"
+                        className="p-2 text-slate-500 cursor-pointer"
                         aria-label={`Toggle ${group.label} submenu`}
                         aria-expanded={isExpanded}
                       >
@@ -140,7 +191,7 @@ export function Navbar() {
             <div className="pt-3">
               <Link href="/contact" onClick={() => setMobileOpen(false)}>
                 <Button variant="primary" size="md" className="w-full">
-                  Contact Us
+                  Let&apos;s Talk
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>

@@ -52,7 +52,7 @@ export default function PrivacyPolicyPage() {
                 4. Contact
               </h2>
               <p className="mt-2">
-                For privacy questions or requests to update or remove your information, email <strong className="text-[#082653]">info@ourzen.in</strong>.
+                For privacy questions or requests to update or remove your information, email <strong className="text-[#082653]">ourzentechnologies@gmail.com</strong>.
               </p>
             </div>
           </div>

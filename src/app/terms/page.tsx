@@ -52,7 +52,7 @@ export default function TermsPage() {
                 4. Contact
               </h2>
               <p className="mt-2">
-                Questions about these terms may be sent to <strong className="text-[#082653]">info@ourzen.in</strong>.
+                Questions about these terms may be sent to <strong className="text-[#082653]">ourzentechnologies@gmail.com</strong>.
               </p>
             </div>
           </div>

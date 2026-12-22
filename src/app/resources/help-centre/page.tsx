@@ -39,7 +39,7 @@ export default function HelpCentrePage() {
                   Direct Email Support
                 </h2>
                 <p className="mt-2 text-sm text-[#64748B]">
-                  Send questions to <strong className="text-[#082653]">info@ourzen.in</strong>. We typically respond within 1 business day.
+                  Send questions to <strong className="text-[#082653]">ourzentechnologies@gmail.com</strong>. We typically respond within 1 business day.
                 </p>
               </Card>
 

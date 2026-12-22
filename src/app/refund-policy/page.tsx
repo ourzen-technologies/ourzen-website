@@ -44,7 +44,7 @@ export default function RefundPolicyPage() {
                 3. Requesting Assistance
               </h2>
               <p className="mt-2">
-                For billing, cancellation, or refund questions, please contact <strong className="text-[#082653]">info@ourzen.in</strong>.
+                For billing, cancellation, or refund questions, please contact <strong className="text-[#082653]">ourzentechnologies@gmail.com</strong>.
               </p>
             </div>
           </div>

@@ -1,6 +1,6 @@
 # OURZEN Technologies
 
-> Technology for growing businesses.
+> One Platform. Endless Possibilities.
 
 OURZEN Technologies is a parent technology company with two distinct divisions:
 1. **Technology Services**: Custom software and digital engineering for clients.
@@ -21,6 +21,7 @@ OURZEN Technologies is a parent technology company with two distinct divisions:
 - [SaaS Development](https://www.ourzen.in/services/saas-development): Multi-tenant SaaS architecture and product engineering.
 - [UI/UX Design](https://www.ourzen.in/services/ui-ux-design): Accessible interfaces, wireframes, and design systems.
 - [API & System Integration](https://www.ourzen.in/services/api-system-integration): Secure REST APIs, webhooks, and system sync.
+- [Software Testing & QA](https://www.ourzen.in/services/software-testing-qa): Functional, regression, and compatibility testing.
 - [Software Maintenance & Support](https://www.ourzen.in/services/software-maintenance-support): Ongoing SLA support, security updates, and enhancements.
 
 ## Solutions
@@ -37,11 +38,15 @@ OURZEN Technologies is a parent technology company with two distinct divisions:
 
 ## Company
 - [Company Overview](https://www.ourzen.in/company)
-- [About Us & Mission](https://www.ourzen.in/about)
+- [About Us](https://www.ourzen.in/about)
+- [Mission & Vision](https://www.ourzen.in/mission-vision)
+- [Our Approach](https://www.ourzen.in/our-approach)
 - [Our Team](https://www.ourzen.in/team)
 - [Careers](https://www.ourzen.in/careers)
 - [Partners](https://www.ourzen.in/partners)
 - [Contact Us](https://www.ourzen.in/contact)
+- [Request a Demo](https://www.ourzen.in/request-demo)
+- [Request a Quote](https://www.ourzen.in/request-quote)
 
 ## Legal
 - [Privacy Policy](https://www.ourzen.in/privacy-policy)
@@ -50,5 +55,5 @@ OURZEN Technologies is a parent technology company with two distinct divisions:
 - [Refund & Cancellation Policy](https://www.ourzen.in/refund-policy)
 
 ## Contact
-- Email: info@ourzen.in
+- Email: ourzentechnologies@gmail.com
 - Website: https://www.ourzen.in/

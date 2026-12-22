@@ -51,8 +51,12 @@ export default async function ServiceDetailPage({
           eyebrow="Technology Services"
           title={service.title}
           description={service.summary}
-          primaryCta={{ label: `Enquire About ${service.shortTitle}`, href: "/contact" }}
+          primaryCta={{ label: `Request Quote: ${service.shortTitle}`, href: "/request-quote" }}
           secondaryCta={{ label: "View All Services", href: "/services" }}
+          breadcrumbs={[
+            { label: "Services", href: "/services" },
+            { label: service.shortTitle },
+          ]}
         />
 
         <section className="bg-white py-20">
@@ -170,7 +174,7 @@ export default async function ServiceDetailPage({
           title={`Start your ${service.shortTitle} project`}
           description="Send us a brief overview of your goals and timeline—we respond within 1 business day."
           primaryLabel="Request a Quote"
-          primaryHref="/contact"
+          primaryHref="/request-quote"
           secondaryLabel="See Case Studies"
           secondaryHref="/resources/case-studies"
         />

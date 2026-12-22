@@ -1,3 +1,6 @@
+export const BRAND_TAGLINE = "One Platform. Endless Possibilities.";
+export const PUBLIC_EMAIL = "ourzentechnologies@gmail.com";
+
 export interface NavItem {
   label: string;
   href: string;
@@ -33,6 +36,7 @@ export const navGroups: NavGroup[] = [
       { label: "SaaS Development", href: "/services/saas-development" },
       { label: "UI/UX Design", href: "/services/ui-ux-design" },
       { label: "API & System Integration", href: "/services/api-system-integration" },
+      { label: "Software Testing & QA", href: "/services/software-testing-qa" },
       { label: "Software Maintenance & Support", href: "/services/software-maintenance-support" },
     ],
   },
@@ -62,7 +66,8 @@ export const navGroups: NavGroup[] = [
     href: "/company",
     items: [
       { label: "About Us", href: "/about" },
-      { label: "Mission & Vision", href: "/about#mission-vision" },
+      { label: "Mission & Vision", href: "/mission-vision" },
+      { label: "Our Approach", href: "/our-approach" },
       { label: "Our Team", href: "/team" },
       { label: "Careers", href: "/careers" },
       { label: "Partners", href: "/partners" },
@@ -275,6 +280,33 @@ export const services: ServiceDetail[] = [
     ],
   },
   {
+    slug: "software-testing-qa",
+    title: "Software Testing & QA",
+    shortTitle: "Testing & QA",
+    tagline: "Systematic quality checks before software reaches your users.",
+    summary:
+      "Reduce release regressions and support issues with structured functional, compatibility, regression, and edge-case testing across web and mobile applications.",
+    benefit: "Fewer production defects & safer releases",
+    deliverables: [
+      "Test plans & acceptance criteria checklists",
+      "Functional, regression & cross-browser QA runs",
+      "Responsive mobile & accessibility verification",
+      "Bug reproduction reports & release sign-off notes",
+    ],
+    idealFor: [
+      "Teams preparing a new product or major feature launch",
+      "Applications experiencing frequent post-release bugs",
+      "Businesses needing independent pre-launch QA review",
+    ],
+    stack: ["Manual QA", "Automated Checks", "Playwright", "Cross-Browser Testing"],
+    process: [
+      "Review requirements and critical user journeys",
+      "Build targeted functional and edge-case test suites",
+      "Execute testing across browsers and screen sizes",
+      "Track fixes and verify release readiness",
+    ],
+  },
+  {
     slug: "software-maintenance-support",
     title: "Software Maintenance & Support",
     shortTitle: "Maintenance & Support",
@@ -313,39 +345,40 @@ export interface CaseStudy {
   tech: string[];
 }
 
+// Illustrative solution scenarios only — no fabricated metrics or client claims (SRS AC-17).
 export const caseStudies: CaseStudy[] = [
   {
     tag: "Retail & Operations",
     division: "Products",
-    title: "Multi-Branch Retail Billing & Inventory Sync",
+    title: "Multi-Branch Retail Billing & Stock Visibility",
     problem:
-      "A growing retail chain struggled with disconnected spreadsheets, slow checkout queues, and delayed end-of-day stock reconciliation.",
+      "Growing retail stores often struggle with disconnected spreadsheets, slow checkout counters, and delayed end-of-day stock reconciliation.",
     solution:
-      "Deployed OURZEN POS with real-time branch synchronization, barcode billing, and automated daily sales summaries.",
-    outcome: "42% faster checkout & real-time stock visibility across branches",
+      "OURZEN POS unifies billing, order tracking, and branch-level reporting into one cloud workflow designed for daily retail operations.",
+    outcome: "Representative workflow. Approved client case studies will be published upon clearance.",
     tech: ["OURZEN POS", "Next.js", "PostgreSQL", "REST APIs"],
   },
   {
     tag: "Workforce & Finance",
     division: "Products",
-    title: "Automated Payroll & Attendance Platform",
+    title: "Structured Payroll & Attendance Management",
     problem:
-      "A 120-person services firm spent 4 days every month manually calculating overtime, deductions, and generating payslips.",
+      "Manual spreadsheet calculations for attendance, deductions, and monthly payslips create repetitive work and avoidable reconciliation errors.",
     solution:
-      "Implemented OURZEN Payroll with attendance import, automated salary/deduction rules, and one-click PDF payslip distribution.",
-    outcome: "Reduced monthly payroll processing from 4 days to under 2 hours",
+      "OURZEN Payroll centralizes employee records, attendance tracking, configurable salary structures, and itemized PDF payslip generation.",
+    outcome: "Representative workflow. Approved client case studies will be published upon clearance.",
     tech: ["OURZEN Payroll", "TypeScript", "Next.js", "Prisma"],
   },
   {
     tag: "Custom SaaS",
     division: "Services",
-    title: "B2B Order & Logistics Portal",
+    title: "B2B Ordering & Operations Portal",
     problem:
-      "A wholesale distributor handled 300+ daily orders over phone and WhatsApp, leading to missed items and billing disputes.",
+      "Wholesale and distribution teams handling orders across phone and chat messages frequently face missed items, pricing confusion, and delayed invoicing.",
     solution:
-      "Built a custom B2B ordering web app with live catalog pricing, order tracking, and automated invoice generation.",
-    outcome: "99.4% order accuracy and 3x faster reorder cycle",
-    tech: ["Next.js", "Node.js", "PostgreSQL", "Cloud Storage"],
+      "A custom B2B web portal built by OURZEN provides live catalog pricing, structured order tracking, and clean invoice workflows.",
+    outcome: "Representative workflow. Approved client case studies will be published upon clearance.",
+    tech: ["Next.js", "Node.js", "PostgreSQL", "REST APIs"],
   },
 ];
 

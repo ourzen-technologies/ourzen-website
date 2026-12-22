@@ -67,8 +67,12 @@ export default function PosProductPage() {
           title="OURZEN POS for Fast Billing &"
           highlight="Smarter Store Ops."
           description="Built for retail shops, supermarkets, and restaurants that need reliable checkout speed, clear order tracking, and real-time sales visibility across every counter."
-          primaryCta={{ label: "Request OURZEN POS Demo", href: "/contact" }}
+          primaryCta={{ label: "Request OURZEN POS Demo", href: "/request-demo" }}
           secondaryCta={{ label: "View Documentation", href: "/resources/docs" }}
+          breadcrumbs={[
+            { label: "Products", href: "/products" },
+            { label: "OURZEN POS" },
+          ]}
         />
 
         <section className="bg-white py-20">
@@ -130,21 +134,21 @@ export default function PosProductPage() {
 
             <Card className="p-7">
               <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
-                Case Study Highlight
+                Representative Workflow
               </p>
               <h3 className="mt-2 font-display text-2xl font-bold text-[#082653]">
-                Multi-Branch Retail Billing &amp; Inventory Sync
+                Multi-Branch Retail Billing &amp; Stock Visibility
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
-                A growing retail chain replaced disconnected spreadsheets with
-                OURZEN POS—achieving 42% faster checkout and real-time stock
-                visibility across branches.
+                Replace disconnected spreadsheets with a unified checkout,
+                order, and branch reporting workflow tailored for growing retail
+                and hospitality operations.
               </p>
               <Link
                 href="/resources/case-studies"
                 className="mt-5 inline-block text-sm font-bold text-[#FF6B00] hover:underline"
               >
-                Read the full case study →
+                Explore solution workflows →
               </Link>
             </Card>
           </div>
@@ -154,7 +158,7 @@ export default function PosProductPage() {
           title="See OURZEN POS running with your catalog"
           description="Book a focused demo and learn how OURZEN POS streamlines billing, orders, and branch reporting."
           primaryLabel="Book POS Demo"
-          primaryHref="/contact"
+          primaryHref="/request-demo"
           secondaryLabel="Explore All Products"
           secondaryHref="/products"
         />

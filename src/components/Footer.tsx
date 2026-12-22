@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { BRAND_TAGLINE, PUBLIC_EMAIL } from "@/lib/site-data";
 
 export function Footer() {
   return (
@@ -9,17 +10,21 @@ export function Footer() {
           <div className="sm:col-span-2 lg:col-span-1">
             <Link href="/" className="inline-block rounded-lg bg-white px-3 py-1.5">
               <Image
-                src="/images/ourzen-logo.jpg"
+                src="/images/ourzen-brand-logo.png"
                 alt="OURZEN Technologies"
-                width={130}
-                height={38}
-                className="h-9 w-auto object-contain"
+                width={180}
+                height={75}
+                className="h-11 w-auto object-contain"
               />
             </Link>
-            <p className="mt-4 text-sm leading-relaxed text-slate-300">
-              Technology for growing businesses. Custom software engineering and
-              practical SaaS products under one trusted brand.
+            <p className="mt-4 text-sm font-semibold text-white">
+              {BRAND_TAGLINE}
             </p>
+            <p className="mt-2 text-sm leading-relaxed text-slate-300">
+              Custom software engineering and practical SaaS products under one
+              trusted technology brand.
+            </p>
+            <p className="mt-3 text-xs text-slate-400">{PUBLIC_EMAIL}</p>
           </div>
 
           <div>
@@ -40,6 +45,11 @@ export function Footer() {
               <li>
                 <Link href="/products/payroll" className="hover:text-white">
                   OURZEN Payroll
+                </Link>
+              </li>
+              <li>
+                <Link href="/request-demo" className="hover:text-white">
+                  Request a Demo
                 </Link>
               </li>
               <li>
@@ -76,8 +86,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/services" className="hover:text-white">
-                  View All Services →
+                <Link href="/request-quote" className="hover:text-white">
+                  Request a Quote
                 </Link>
               </li>
             </ul>
@@ -127,6 +137,16 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/mission-vision" className="hover:text-white">
+                  Mission &amp; Vision
+                </Link>
+              </li>
+              <li>
+                <Link href="/our-approach" className="hover:text-white">
+                  Our Approach
+                </Link>
+              </li>
+              <li>
                 <Link href="/team" className="hover:text-white">
                   Our Team
                 </Link>
@@ -134,11 +154,6 @@ export function Footer() {
               <li>
                 <Link href="/careers" className="hover:text-white">
                   Careers
-                </Link>
-              </li>
-              <li>
-                <Link href="/partners" className="hover:text-white">
-                  Partners
                 </Link>
               </li>
               <li>

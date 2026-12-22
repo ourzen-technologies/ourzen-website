@@ -1,0 +1,67 @@
+import type { Metadata } from "next";
+import { CheckCircle2 } from "lucide-react";
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
+import { PageHeader } from "@/components/PageHeader";
+import { Card } from "@/components/ui/card";
+import { EnquiryForm } from "@/components/EnquiryForm";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Request a Demo — OURZEN POS & OURZEN Payroll",
+  description:
+    "Schedule a guided demo of OURZEN POS or OURZEN Payroll tailored to your business workflow.",
+  path: "/request-demo",
+});
+
+export default function RequestDemoPage() {
+  return (
+    <div className="flex min-h-screen flex-col bg-white text-[#082653]">
+      <Navbar />
+      <main className="flex-1">
+        <PageHeader
+          eyebrow="Product Demo"
+          title="Request a"
+          highlight="Product Demo."
+          description="See how OURZEN POS or OURZEN Payroll fits your daily operations. Tell us about your business and we will arrange a focused walkthrough."
+          breadcrumbs={[
+            { label: "Products", href: "/products" },
+            { label: "Request a Demo" },
+          ]}
+        />
+
+        <section className="bg-white py-20">
+          <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+            <div className="space-y-6 lg:col-span-5">
+              <Card className="p-7">
+                <h2 className="font-display text-xl font-bold text-[#082653]">
+                  What to Expect in Your Demo
+                </h2>
+                <ul className="mt-5 space-y-3 text-sm text-[#64748B]">
+                  {[
+                    "Walkthrough focused on your real business workflow",
+                    "Live view of billing, orders, or payroll processing",
+                    "Clear answers on setup, integrations, and onboarding",
+                    "Zero pressure—only what is relevant to your team",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#FF6B00]" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </Card>
+            </div>
+
+            <div className="lg:col-span-7">
+              <Card className="p-6 sm:p-8">
+                <EnquiryForm mode="demo" defaultTopic="OURZEN POS" />
+              </Card>
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </div>
+  );
+}

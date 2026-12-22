@@ -67,8 +67,12 @@ export default function PayrollProductPage() {
           title="OURZEN Payroll for Accurate,"
           highlight="Stress-Free Paydays."
           description="Replace fragile spreadsheets with a structured payroll suite covering employee records, attendance, salary rules, automated runs, and professional payslips."
-          primaryCta={{ label: "Request OURZEN Payroll Demo", href: "/contact" }}
+          primaryCta={{ label: "Request OURZEN Payroll Demo", href: "/request-demo" }}
           secondaryCta={{ label: "View Documentation", href: "/resources/docs" }}
+          breadcrumbs={[
+            { label: "Products", href: "/products" },
+            { label: "OURZEN Payroll" },
+          ]}
         />
 
         <section className="bg-white py-20">
@@ -130,21 +134,21 @@ export default function PayrollProductPage() {
 
             <Card className="p-7">
               <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
-                Case Study Highlight
+                Representative Workflow
               </p>
               <h3 className="mt-2 font-display text-2xl font-bold text-[#082653]">
-                From 4 Days to Under 2 Hours
+                Structured Monthly Payroll Runs
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
-                A 120-person services firm implemented OURZEN Payroll with
-                attendance import, automated deductions, and one-click PDF
-                payslip distribution.
+                Centralize employee records, attendance, configurable salary
+                structures, and itemized PDF payslips in one repeatable workflow
+                designed to minimize manual spreadsheet errors.
               </p>
               <Link
                 href="/resources/case-studies"
                 className="mt-5 inline-block text-sm font-bold text-[#FF6B00] hover:underline"
               >
-                Read the full case study →
+                Explore solution workflows →
               </Link>
             </Card>
           </div>
@@ -154,7 +158,7 @@ export default function PayrollProductPage() {
           title="Simplify your next monthly payroll run"
           description="Request a guided demo of OURZEN Payroll tailored to your team size and salary structure."
           primaryLabel="Book Payroll Demo"
-          primaryHref="/contact"
+          primaryHref="/request-demo"
           secondaryLabel="Explore All Products"
           secondaryHref="/products"
         />

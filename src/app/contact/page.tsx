@@ -39,7 +39,7 @@ export default function ContactPage() {
                     <Mail className="mt-0.5 h-5 w-5 text-[#FF6B00]" />
                     <div>
                       <p className="font-semibold">Email</p>
-                      <p className="text-[#64748B]">info@ourzen.in</p>
+                      <p className="text-[#64748B]">ourzentechnologies@gmail.com</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">

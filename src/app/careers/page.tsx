@@ -1,41 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Rocket } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
-
+import { Button } from "@/components/ui/button";
 import { buildMetadata } from "@/lib/seo";
+import { PUBLIC_EMAIL } from "@/lib/site-data";
 
 export const metadata: Metadata = buildMetadata({
   title: "Careers",
   description:
-    "Explore career opportunities with OURZEN Technologies across software engineering, product, design, and customer success.",
+    "Learn about careers at OURZEN Technologies and how to share your profile for future opportunities.",
   path: "/careers",
 });
-
-const roles = [
-  {
-    title: "Full-Stack Engineer (Next.js & TypeScript)",
-    type: "Engineering • Full-time",
-    summary:
-      "Build client web applications and contribute to core features across OURZEN POS and OURZEN Payroll.",
-  },
-  {
-    title: "UI/UX Designer",
-    type: "Product & Design • Full-time / Contract",
-    summary:
-      "Design clear, accessible interfaces and reusable component systems for SaaS products and business portals.",
-  },
-  {
-    title: "Product Onboarding & Support Specialist",
-    type: "Customer Success • Full-time",
-    summary:
-      "Help retail and services teams onboard smoothly onto OURZEN POS and OURZEN Payroll.",
-  },
-];
 
 export default function CareersPage() {
   return (
@@ -46,32 +26,39 @@ export default function CareersPage() {
           eyebrow="Careers"
           title="Build Practical Software That"
           highlight="Businesses Rely On."
-          description="We value clear thinking, clean code, ownership, and direct communication. Reach out if you enjoy shipping software that solves real operational problems."
-          primaryCta={{ label: "Send Your Profile", href: "/contact" }}
+          description="We value clear thinking, clean code, ownership, and direct communication."
+          breadcrumbs={[
+            { label: "Company", href: "/company" },
+            { label: "Careers" },
+          ]}
+          primaryCta={{ label: "Share Your Profile", href: "/contact" }}
         />
 
         <section className="bg-white py-20">
-          <div className="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">
-            {roles.map((role) => (
-              <Card key={role.title} className="flex flex-col justify-between gap-4 p-7 sm:flex-row sm:items-center">
-                <div>
-                  <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
-                    <Rocket className="h-3.5 w-3.5" />
-                    {role.type}
-                  </div>
-                  <h2 className="mt-2 font-display text-xl font-bold text-[#082653]">
-                    {role.title}
-                  </h2>
-                  <p className="mt-1.5 text-sm text-[#64748B]">{role.summary}</p>
-                </div>
-                <Link
-                  href="/contact"
-                  className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-[#082653] px-4 py-2 text-sm font-semibold text-[#082653] transition-colors hover:bg-[#082653] hover:text-white"
-                >
-                  Apply <ArrowRight className="h-4 w-4" />
+          <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+            <Card className="p-8 text-center sm:p-10">
+              <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#F3F6FA]">
+                <Mail className="h-6 w-6 text-[#FF6B00]" />
+              </div>
+              <h2 className="mt-5 font-display text-2xl font-bold text-[#082653]">
+                No Current Open Positions
+              </h2>
+              <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-[#64748B]">
+                We don&apos;t have active job openings listed right now. When new
+                roles open across engineering, product, design, or support, they
+                will be posted here. You&apos;re always welcome to introduce
+                yourself via our contact form or at{" "}
+                <strong className="text-[#082653]">{PUBLIC_EMAIL}</strong>.
+              </p>
+              <div className="mt-7 flex justify-center">
+                <Link href="/contact">
+                  <Button variant="primary" size="md">
+                    Introduce Yourself
+                    <ArrowRight className="h-4 w-4" />
+                  </Button>
                 </Link>
-              </Card>
-            ))}
+              </div>
+            </Card>
           </div>
         </section>
 

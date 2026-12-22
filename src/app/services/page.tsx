@@ -27,13 +27,14 @@ export default function ServicesPage() {
           title="Custom Engineering Built"
           highlight="Around Your Business."
           description="Dedicated software development services for organizations that need tailored websites, web applications, mobile apps, SaaS platforms, integrations, and ongoing support."
-          primaryCta={{ label: "Discuss Your Project", href: "/contact" }}
+          primaryCta={{ label: "Request a Quote", href: "/request-quote" }}
           secondaryCta={{ label: "View Our Products", href: "/products" }}
+          breadcrumbs={[{ label: "Services" }]}
         />
 
         <section className="bg-white py-20">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {services.map((service, i) => (
                 <Card
                   key={service.slug}
@@ -71,8 +72,8 @@ export default function ServicesPage() {
         <CtaBanner
           title="Not sure which service fits your project?"
           description="Share your goals and constraints—we'll recommend whether custom development or a ready SaaS product is the better fit."
-          primaryLabel="Talk to Engineering"
-          primaryHref="/contact"
+          primaryLabel="Request a Quote"
+          primaryHref="/request-quote"
           secondaryLabel="Explore Solutions"
           secondaryHref="/solutions"
         />

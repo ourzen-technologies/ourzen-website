@@ -44,7 +44,7 @@ export default function CookiePolicyPage() {
                 3. Contact
               </h2>
               <p className="mt-2">
-                If you have questions about our cookie practices, email <strong className="text-[#082653]">info@ourzen.in</strong>.
+                If you have questions about our cookie practices, email <strong className="text-[#082653]">ourzentechnologies@gmail.com</strong>.
               </p>
             </div>
           </div>

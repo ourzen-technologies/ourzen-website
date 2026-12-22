@@ -27,8 +27,9 @@ export default function ProductsPage() {
           title="Software Products Built to"
           highlight="Run Daily Operations."
           description="Purpose-built SaaS platforms owned, maintained, and continuously improved by OURZEN Technologies—separate from our custom client development services."
-          primaryCta={{ label: "Request a Product Demo", href: "/contact" }}
+          primaryCta={{ label: "Request a Product Demo", href: "/request-demo" }}
           secondaryCta={{ label: "View Product Updates", href: "/products/updates" }}
+          breadcrumbs={[{ label: "Products" }]}
         />
 
         <section className="bg-white py-20">
@@ -74,7 +75,7 @@ export default function ProductsPage() {
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </Link>
-                  <Link href="/contact">
+                  <Link href="/request-demo">
                     <Button variant="secondary" size="md">
                       Book Demo
                     </Button>
@@ -122,7 +123,7 @@ export default function ProductsPage() {
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </Link>
-                  <Link href="/contact">
+                  <Link href="/request-demo">
                     <Button variant="secondary" size="md">
                       Book Demo
                     </Button>
@@ -163,14 +164,15 @@ export default function ProductsPage() {
               <Card className="p-6">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#64748B]">
                   <Clock className="h-4 w-4 text-[#FF6B00]" />
-                  Planned Module
+                  Expanding Suite
                 </div>
                 <h3 className="mt-3 font-display text-xl font-bold text-[#082653]">
-                  Inventory &amp; Procurement Suite
+                  Future SaaS Products
                 </h3>
                 <p className="mt-2 text-sm text-[#64748B]">
-                  Supplier purchase orders, reorder alerts, and warehouse stock
-                  transfers integrated natively with OURZEN POS.
+                  New OURZEN-owned software products will be announced here once
+                  ready for public release. Follow Product Updates for the latest
+                  verified milestones.
                 </p>
               </Card>
               <Card className="p-6">
@@ -200,7 +202,7 @@ export default function ProductsPage() {
           title="Want to see our products in action?"
           description="Schedule a walkthrough of OURZEN POS or OURZEN Payroll with our team."
           primaryLabel="Request a Demo"
-          primaryHref="/contact"
+          primaryHref="/request-demo"
           secondaryLabel="View Case Studies"
           secondaryHref="/resources/case-studies"
         />
