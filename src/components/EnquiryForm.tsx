@@ -5,14 +5,17 @@ import { Button } from "@/components/ui/button";
 import { CheckCircle2, Send } from "lucide-react";
 
 const services = [
+  "OURZEN POS",
+  "OURZEN Payroll",
+  "Custom Software Development",
   "Website Development",
   "Web Application Development",
   "Mobile App Development",
-  "Custom Software Development",
-  "Business Process Automation",
+  "SaaS Development",
+  "UI/UX Design",
   "API & System Integration",
-  "OURZEN POS",
-  "OURZEN Payroll",
+  "Software Maintenance & Support",
+  "General / Partnership Enquiry",
 ];
 
 export function EnquiryForm() {

@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -19,6 +18,7 @@ import {
   Zap,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { EnquiryForm } from "@/components/EnquiryForm";
@@ -28,36 +28,42 @@ const services = [
   {
     icon: Globe,
     title: "Website Development",
+    href: "/services/website-development",
     desc: "Fast, SEO-ready corporate websites and digital platforms engineered to convert visitors into customers.",
     benefit: "Sub-second load times & mobile-first UX",
   },
   {
     icon: Layers,
     title: "Web Application Development",
+    href: "/services/web-application-development",
     desc: "Scalable SaaS portals, client dashboards, and internal operations tools built with modern React & Next.js.",
     benefit: "Role-based access & real-time data",
   },
   {
     icon: Smartphone,
     title: "Mobile App Development",
+    href: "/services/mobile-app-development",
     desc: "Intuitive iOS and Android applications designed for reliability, offline resilience, and smooth performance.",
     benefit: "Cross-platform speed & native feel",
   },
   {
     icon: Code2,
     title: "Custom Software Development",
+    href: "/services/custom-software-development",
     desc: "Tailored software systems architected around your exact business workflows—never forcing you into generic templates.",
     benefit: "100% IP ownership & zero bloat",
   },
   {
     icon: Workflow,
-    title: "Business Process Automation",
-    desc: "Eliminate repetitive manual data entry by connecting billing, inventory, HR, and reporting into automated pipelines.",
-    benefit: "Fewer human errors & faster turnaround",
+    title: "SaaS Development",
+    href: "/services/saas-development",
+    desc: "Multi-tenant software products architected by a team that builds and operates its own SaaS platforms.",
+    benefit: "Production-grade SaaS architecture",
   },
   {
     icon: Cpu,
     title: "API & System Integration",
+    href: "/services/api-system-integration",
     desc: "Secure REST & webhook integrations connecting payment gateways, ERPs, CRMs, and third-party services.",
     benefit: "Unified data across your stack",
   },
@@ -208,13 +214,13 @@ export default function HomePage() {
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
-                <Link href="#contact">
+                <Link href="/contact">
                   <Button variant="primary" size="lg">
                     Discuss Your Project
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>
-                <Link href="#products">
+                <Link href="/products">
                   <Button variant="secondary" size="lg">
                     Explore Our Products
                   </Button>
@@ -345,10 +351,10 @@ export default function HomePage() {
                         {service.benefit}
                       </span>
                       <Link
-                        href="#contact"
+                        href={service.href}
                         className="inline-flex items-center gap-1 text-xs font-bold text-[#FF6B00] hover:underline"
                       >
-                        Enquire <ArrowRight className="h-3.5 w-3.5" />
+                        Learn more <ArrowRight className="h-3.5 w-3.5" />
                       </Link>
                     </div>
                   </Card>
@@ -409,11 +415,16 @@ export default function HomePage() {
                   ))}
                 </ul>
 
-                <div className="mt-8">
-                  <Link href="#contact">
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <Link href="/products/pos">
                     <Button variant="primary" size="md">
-                      Request OURZEN POS Demo
+                      Explore OURZEN POS
                       <ArrowRight className="h-4 w-4" />
+                    </Button>
+                  </Link>
+                  <Link href="/contact">
+                    <Button variant="secondary" size="md">
+                      Request Demo
                     </Button>
                   </Link>
                 </div>
@@ -451,11 +462,16 @@ export default function HomePage() {
                   ))}
                 </ul>
 
-                <div className="mt-8">
-                  <Link href="#contact">
-                    <Button variant="secondary" size="md">
-                      Request OURZEN Payroll Demo
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <Link href="/products/payroll">
+                    <Button variant="primary" size="md">
+                      Explore OURZEN Payroll
                       <ArrowRight className="h-4 w-4" />
+                    </Button>
+                  </Link>
+                  <Link href="/contact">
+                    <Button variant="secondary" size="md">
+                      Request Demo
                     </Button>
                   </Link>
                 </div>
@@ -801,122 +817,7 @@ export default function HomePage() {
         </section>
       </main>
 
-      {/* 11. FOOTER (Deep Navy #14243B) */}
-      <footer className="bg-[#14243B] text-white">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-          <div className="grid gap-10 md:grid-cols-4">
-            <div className="md:col-span-1">
-              <div className="inline-block rounded-lg bg-white px-3 py-1.5">
-                <Image
-                  src="/images/ourzen-logo.jpg"
-                  alt="OURZEN Technologies"
-                  width={130}
-                  height={38}
-                  className="h-9 w-auto object-contain"
-                />
-              </div>
-              <p className="mt-4 text-sm leading-relaxed text-slate-300">
-                Technology that moves businesses forward. Custom software
-                engineering and practical SaaS products.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#FF6B00]">
-                Services
-              </h3>
-              <ul className="mt-4 space-y-2.5 text-sm text-slate-300">
-                <li>
-                  <Link href="#services" className="hover:text-white">
-                    Website Development
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#services" className="hover:text-white">
-                    App Development
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#services" className="hover:text-white">
-                    Custom Software
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#services" className="hover:text-white">
-                    Business Automation
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#FF6B00]">
-                Products
-              </h3>
-              <ul className="mt-4 space-y-2.5 text-sm text-slate-300">
-                <li>
-                  <Link href="#products" className="hover:text-white">
-                    OURZEN POS
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#products" className="hover:text-white">
-                    OURZEN Payroll
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#work" className="hover:text-white">
-                    Case Studies
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#FF6B00]">
-                Company
-              </h3>
-              <ul className="mt-4 space-y-2.5 text-sm text-slate-300">
-                <li>
-                  <Link href="#about" className="hover:text-white">
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#process" className="hover:text-white">
-                    Our Process
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#faq" className="hover:text-white">
-                    FAQs
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#contact" className="hover:text-white">
-                    Contact Us
-                  </Link>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs text-slate-400 sm:flex-row">
-            <p>
-              © 2026 OURZEN Technologies. All rights
-              reserved.
-            </p>
-            <div className="flex gap-6">
-              <Link href="#contact" className="hover:text-white">
-                Privacy Policy
-              </Link>
-              <Link href="#contact" className="hover:text-white">
-                Terms &amp; Conditions
-              </Link>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
