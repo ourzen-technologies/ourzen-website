@@ -8,12 +8,14 @@ import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 import { guides } from "@/lib/site-data";
 
-export const metadata: Metadata = {
-  title: "Guides & Insights | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Guides & Insights",
   description:
     "Checklists and implementation guides covering custom software scoping, website SEO launches, and OURZEN POS onboarding.",
-  alternates: { canonical: "/resources/guides" },
-};
+  path: "/resources/guides",
+});
 
 export default function GuidesPage() {
   return (

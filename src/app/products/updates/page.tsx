@@ -5,12 +5,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
   title: "Product Updates — OURZEN POS & OURZEN Payroll",
   description:
     "Latest product announcements, improvements, and roadmap milestones for OURZEN software products.",
-  alternates: { canonical: "/products/updates" },
-};
+  path: "/products/updates",
+});
 
 const updates = [
   {

@@ -13,6 +13,8 @@ export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
 }
 
+import { buildMetadata } from "@/lib/seo";
+
 export async function generateMetadata({
   params,
 }: {
@@ -21,11 +23,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const service = services.find((s) => s.slug === slug);
   if (!service) return {};
-  return {
-    title: `${service.title} | OURZEN Technologies`,
+  return buildMetadata({
+    title: service.title,
     description: service.summary,
-    alternates: { canonical: `/services/${service.slug}` },
-  };
+    path: `/services/${service.slug}`,
+  });
 }
 
 export default async function ServiceDetailPage({

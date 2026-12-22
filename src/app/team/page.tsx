@@ -6,12 +6,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
-  title: "Our Team — Engineering & Product Leadership | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Our Team — Engineering & Product Leadership",
   description:
     "Meet the engineering, product, design, and delivery teams behind OURZEN Technologies.",
-  alternates: { canonical: "/team" },
-};
+  path: "/team",
+});
 
 const disciplines = [
   {

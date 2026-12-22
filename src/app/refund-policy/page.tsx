@@ -3,11 +3,13 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata: Metadata = {
-  title: "Refund & Cancellation Policy | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Refund & Cancellation Policy",
   description: "Refund and cancellation terms for OURZEN Technologies services and SaaS subscriptions.",
-  alternates: { canonical: "/refund-policy" },
-};
+  path: "/refund-policy",
+});
 
 export default function RefundPolicyPage() {
   return (

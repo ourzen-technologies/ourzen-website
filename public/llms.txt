@@ -1,20 +1,53 @@
 # OURZEN Technologies
 
-> Technology that moves businesses forward.
+> Technology for growing businesses.
 
-OURZEN Technologies is a software engineering and SaaS company providing custom digital solutions and its own business software products.
+OURZEN Technologies is a parent technology company with two distinct divisions:
+1. **Technology Services**: Custom software and digital engineering for clients.
+2. **Software Products**: SaaS products owned and operated by OURZEN.
 
-## Primary Services
-- Website Development: Fast, SEO-ready corporate websites and digital platforms.
-- Web Application Development: Scalable SaaS portals, dashboards, and internal tools.
-- Mobile App Development: Reliable iOS and Android applications.
-- Custom Software Development: Bespoke software tailored to business workflows with 100% IP ownership.
-- Business Process Automation: Connecting billing, inventory, HR, and reporting.
-- API & System Integration: Secure REST and webhook integrations.
+## Software Products
+- [All Products](https://www.ourzen.in/products): Overview of the OURZEN SaaS suite and product roadmap.
+- [OURZEN POS](https://www.ourzen.in/products/pos): Fast billing, order & invoice management, and multi-branch Point of Sale visibility.
+- [OURZEN Payroll](https://www.ourzen.in/products/payroll): Employee records, attendance & leave tracking, salary structures, automated runs, and PDF payslips.
+- [Product Updates](https://www.ourzen.in/products/updates): Release notes and roadmap updates.
 
-## SaaS Products
-- OURZEN POS: Point of Sale, order & invoice management, and real-time operational visibility.
-- OURZEN Payroll: Employee records, automated payroll processing, salary structures, payslips, and attendance tracking.
+## Technology Services
+- [All Services](https://www.ourzen.in/services): Full list of custom engineering services.
+- [Custom Software Development](https://www.ourzen.in/services/custom-software-development): Bespoke business software with 100% IP ownership.
+- [Website Development](https://www.ourzen.in/services/website-development): Fast, SEO-ready corporate websites and digital platforms.
+- [Web Application Development](https://www.ourzen.in/services/web-application-development): Scalable portals, dashboards, and internal tools.
+- [Mobile App Development](https://www.ourzen.in/services/mobile-app-development): Reliable iOS and Android applications.
+- [SaaS Development](https://www.ourzen.in/services/saas-development): Multi-tenant SaaS architecture and product engineering.
+- [UI/UX Design](https://www.ourzen.in/services/ui-ux-design): Accessible interfaces, wireframes, and design systems.
+- [API & System Integration](https://www.ourzen.in/services/api-system-integration): Secure REST APIs, webhooks, and system sync.
+- [Software Maintenance & Support](https://www.ourzen.in/services/software-maintenance-support): Ongoing SLA support, security updates, and enhancements.
+
+## Solutions
+- [Solutions](https://www.ourzen.in/solutions): Industry solutions, business needs, and custom business solutions combining OURZEN products and services.
+
+## Shared Resources
+- [Resources Hub](https://www.ourzen.in/resources)
+- [Blog](https://www.ourzen.in/resources/blog)
+- [Case Studies](https://www.ourzen.in/resources/case-studies)
+- [Guides & Insights](https://www.ourzen.in/resources/guides)
+- [FAQs](https://www.ourzen.in/resources/faqs)
+- [Help Centre](https://www.ourzen.in/resources/help-centre)
+- [Product Documentation](https://www.ourzen.in/resources/docs)
+
+## Company
+- [Company Overview](https://www.ourzen.in/company)
+- [About Us & Mission](https://www.ourzen.in/about)
+- [Our Team](https://www.ourzen.in/team)
+- [Careers](https://www.ourzen.in/careers)
+- [Partners](https://www.ourzen.in/partners)
+- [Contact Us](https://www.ourzen.in/contact)
+
+## Legal
+- [Privacy Policy](https://www.ourzen.in/privacy-policy)
+- [Terms & Conditions](https://www.ourzen.in/terms)
+- [Cookie Policy](https://www.ourzen.in/cookie-policy)
+- [Refund & Cancellation Policy](https://www.ourzen.in/refund-policy)
 
 ## Contact
 - Email: info@ourzen.in

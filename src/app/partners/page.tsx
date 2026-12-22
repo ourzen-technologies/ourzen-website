@@ -6,12 +6,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
-  title: "Partners | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Partners",
   description:
     "Partner with OURZEN Technologies for SaaS reselling, hardware/POS integration, or technical delivery collaboration.",
-  alternates: { canonical: "/partners" },
-};
+  path: "/partners",
+});
 
 export default function PartnersPage() {
   return (

@@ -6,12 +6,14 @@ import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 import { caseStudies } from "@/lib/site-data";
 
-export const metadata: Metadata = {
-  title: "Case Studies — Proven Outcomes | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Case Studies — Proven Outcomes",
   description:
     "Demonstrated engineering and product outcomes across retail POS, automated payroll, and custom B2B software.",
-  alternates: { canonical: "/resources/case-studies" },
-};
+  path: "/resources/case-studies",
+});
 
 export default function CaseStudiesPage() {
   return (

@@ -15,12 +15,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
-  title: "Resources — Blog, Case Studies, Guides & Docs | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Resources — Blog, Case Studies, Guides & Docs",
   description:
     "Explore OURZEN Technologies articles, case studies, practical guides, FAQs, Help Centre, and product documentation.",
-  alternates: { canonical: "/resources" },
-};
+  path: "/resources",
+});
 
 const resourceCards = [
   {

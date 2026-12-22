@@ -5,12 +5,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { FaqAccordion } from "@/components/FaqAccordion";
 
-export const metadata: Metadata = {
-  title: "FAQs — Frequently Asked Questions | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "FAQs — Frequently Asked Questions",
   description:
     "Answers to common questions about OURZEN Technologies custom development, IP ownership, pricing, support, OURZEN POS, and OURZEN Payroll.",
-  alternates: { canonical: "/resources/faqs" },
-};
+  path: "/resources/faqs",
+});
 
 export default function FaqsPage() {
   return (

@@ -7,12 +7,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
-  title: "Help Centre — Onboarding & Support | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Help Centre — Onboarding & Support",
   description:
     "Find onboarding resources, support contact channels, and FAQs for OURZEN POS, OURZEN Payroll, and custom software projects.",
-  alternates: { canonical: "/resources/help-centre" },
-};
+  path: "/resources/help-centre",
+});
 
 export default function HelpCentrePage() {
   return (

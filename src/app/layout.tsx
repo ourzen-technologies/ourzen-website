@@ -16,18 +16,32 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.ourzen.in"),
-  title: "OURZEN Technologies — Custom Software, Apps & Business SaaS",
+  title: {
+    default: "OURZEN Technologies — Custom Software, Apps & Business SaaS",
+    template: "%s | OURZEN Technologies",
+  },
   description:
-    "OURZEN Technologies builds websites, mobile apps, and custom software, alongside our own SaaS products: OURZEN POS and OURZEN Payroll.",
+    "OURZEN Technologies builds custom software, websites, web apps, mobile apps, and SaaS platforms—alongside our own products: OURZEN POS and OURZEN Payroll.",
   keywords: [
     "OURZEN Technologies",
+    "custom software development",
     "website development",
-    "app development",
-    "custom software",
+    "web application development",
+    "mobile app development",
+    "SaaS development",
+    "UI/UX design",
+    "API integration",
+    "software maintenance",
     "OURZEN POS",
     "OURZEN Payroll",
     "business automation",
   ],
+  authors: [{ name: "OURZEN Technologies", url: "https://www.ourzen.in" }],
+  creator: "OURZEN Technologies",
+  publisher: "OURZEN Technologies",
+  formatDetection: {
+    telephone: false,
+  },
   alternates: {
     canonical: "/",
   },
@@ -46,8 +60,9 @@ export const metadata: Metadata = {
     title: "OURZEN Technologies — Technology That Moves Businesses Forward",
     description:
       "From websites and mobile applications to custom software and business management platforms, we help businesses turn ideas into practical technology.",
-    url: "https://www.ourzen.in",
+    url: "https://www.ourzen.in/",
     siteName: "OURZEN Technologies",
+    locale: "en_IN",
     type: "website",
     images: [
       {
@@ -62,7 +77,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "OURZEN Technologies — Custom Software, Apps & Business SaaS",
     description:
-      "Website development, mobile apps, custom software, OURZEN POS, and OURZEN Payroll.",
+      "Website development, mobile apps, custom software, SaaS development, OURZEN POS, and OURZEN Payroll.",
     images: ["/images/ourzen-logo.jpg"],
   },
   icons: {

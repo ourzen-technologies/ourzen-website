@@ -8,12 +8,14 @@ import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 import { services } from "@/lib/site-data";
 
-export const metadata: Metadata = {
-  title: "Technology Services — Custom Software, Web, App & SaaS | OURZEN",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Technology Services — Custom Software, Web, App & SaaS",
   description:
     "Explore OURZEN Technologies engineering services: custom software, websites, web apps, mobile apps, SaaS development, UI/UX design, APIs, and support.",
-  alternates: { canonical: "/services" },
-};
+  path: "/services",
+});
 
 export default function ServicesPage() {
   return (

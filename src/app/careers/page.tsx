@@ -7,12 +7,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
-  title: "Careers | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Careers",
   description:
     "Explore career opportunities with OURZEN Technologies across software engineering, product, design, and customer success.",
-  alternates: { canonical: "/careers" },
-};
+  path: "/careers",
+});
 
 const roles = [
   {

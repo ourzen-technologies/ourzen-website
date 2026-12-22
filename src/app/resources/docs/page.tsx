@@ -7,12 +7,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
-  title: "Product Documentation | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Product Documentation",
   description:
     "Documentation hub for OURZEN POS, OURZEN Payroll, and API integration references.",
-  alternates: { canonical: "/resources/docs" },
-};
+  path: "/resources/docs",
+});
 
 export default function DocsPage() {
   return (

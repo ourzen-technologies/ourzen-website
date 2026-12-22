@@ -6,12 +6,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { Card } from "@/components/ui/card";
 import { EnquiryForm } from "@/components/EnquiryForm";
 
-export const metadata: Metadata = {
-  title: "Contact Us | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Contact Us",
   description:
     "Contact OURZEN Technologies for custom software development, website or app projects, OURZEN POS, or OURZEN Payroll demos.",
-  alternates: { canonical: "/contact" },
-};
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

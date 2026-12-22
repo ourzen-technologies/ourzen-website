@@ -9,11 +9,19 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
       {
-        userAgent: ["GPTBot", "ChatGPT-User", "ClaudeBot", "PerplexityBot", "Google-Extended"],
+        userAgent: [
+          "GPTBot",
+          "ChatGPT-User",
+          "OAI-SearchBot",
+          "ClaudeBot",
+          "PerplexityBot",
+          "Google-Extended",
+        ],
         allow: "/",
         disallow: ["/api/"],
       },
     ],
     sitemap: "https://www.ourzen.in/sitemap.xml",
+    host: "https://www.ourzen.in",
   };
 }

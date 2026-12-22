@@ -3,11 +3,13 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata: Metadata = {
-  title: "Cookie Policy | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Cookie Policy",
   description: "How OURZEN Technologies uses cookies and similar browser storage.",
-  alternates: { canonical: "/cookie-policy" },
-};
+  path: "/cookie-policy",
+});
 
 export default function CookiePolicyPage() {
   return (

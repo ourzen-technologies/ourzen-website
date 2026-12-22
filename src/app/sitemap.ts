@@ -3,41 +3,51 @@ import { services } from "@/lib/site-data";
 
 const BASE_URL = "https://www.ourzen.in";
 
-const staticRoutes = [
-  "",
-  "/products",
-  "/products/pos",
-  "/products/payroll",
-  "/products/updates",
-  "/services",
-  "/solutions",
-  "/resources",
-  "/resources/blog",
-  "/resources/case-studies",
-  "/resources/guides",
-  "/resources/faqs",
-  "/resources/help-centre",
-  "/resources/docs",
-  "/company",
-  "/about",
-  "/team",
-  "/careers",
-  "/partners",
-  "/contact",
-  "/privacy-policy",
-  "/terms",
-  "/cookie-policy",
-  "/refund-policy",
+interface RouteEntry {
+  path: string;
+  changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
+  priority: number;
+}
+
+const staticRoutes: RouteEntry[] = [
+  { path: "", changeFrequency: "weekly", priority: 1.0 },
+  { path: "/products", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/products/pos", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/products/payroll", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/products/updates", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/services", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/solutions", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/resources", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/resources/blog", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/resources/case-studies", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/resources/guides", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/resources/faqs", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/resources/help-centre", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/resources/docs", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/company", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/about", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/team", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/careers", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/partners", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/contact", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/privacy-policy", changeFrequency: "yearly", priority: 0.3 },
+  { path: "/terms", changeFrequency: "yearly", priority: 0.3 },
+  { path: "/cookie-policy", changeFrequency: "yearly", priority: 0.3 },
+  { path: "/refund-policy", changeFrequency: "yearly", priority: 0.3 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-12-22");
-  const serviceRoutes = services.map((s) => `/services/${s.slug}`);
+  const serviceRoutes: RouteEntry[] = services.map((s) => ({
+    path: `/services/${s.slug}`,
+    changeFrequency: "monthly",
+    priority: 0.85,
+  }));
 
-  return [...staticRoutes, ...serviceRoutes].map((route) => ({
-    url: `${BASE_URL}${route || "/"}`,
+  return [...staticRoutes, ...serviceRoutes].map((entry) => ({
+    url: `${BASE_URL}${entry.path || "/"}`,
     lastModified,
-    changeFrequency: route === "" ? "weekly" : "monthly",
-    priority: route === "" ? 1 : route.startsWith("/products") || route.startsWith("/services") ? 0.9 : 0.7,
+    changeFrequency: entry.changeFrequency,
+    priority: entry.priority,
   }));
 }

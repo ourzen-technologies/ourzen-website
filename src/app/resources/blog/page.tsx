@@ -8,12 +8,14 @@ import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 import { blogPosts } from "@/lib/site-data";
 
-export const metadata: Metadata = {
-  title: "Blog — Software, SaaS & Operations Insights | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Blog — Software, SaaS & Operations Insights",
   description:
     "Practical articles from the OURZEN Technologies engineering and product teams on software architecture, POS workflows, and payroll automation.",
-  alternates: { canonical: "/resources/blog" },
-};
+  path: "/resources/blog",
+});
 
 export default function BlogPage() {
   return (

@@ -8,12 +8,14 @@ import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
-export const metadata: Metadata = {
-  title: "Products — OURZEN POS & OURZEN Payroll | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Products — OURZEN POS & OURZEN Payroll",
   description:
     "Explore SaaS software products built and owned by OURZEN Technologies, including OURZEN POS and OURZEN Payroll.",
-  alternates: { canonical: "/products" },
-};
+  path: "/products",
+});
 
 export default function ProductsPage() {
   return (

@@ -7,12 +7,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
-  title: "Company — About, Team, Careers & Partners | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Company — About, Team, Careers & Partners",
   description:
     "Learn about OURZEN Technologies—our mission, team, careers, partnerships, and contact details.",
-  alternates: { canonical: "/company" },
-};
+  path: "/company",
+});
 
 const companyLinks = [
   { icon: Building2, title: "About Us", desc: "Who we are and why we run both a services division and a SaaS product suite.", href: "/about" },

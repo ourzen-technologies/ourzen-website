@@ -16,12 +16,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
-  title: "Solutions — Industry & Business Solutions | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Solutions — Industry & Business Solutions",
   description:
     "Discover how OURZEN combines SaaS products and custom software engineering to solve real retail, hospitality, workforce, and operational challenges.",
-  alternates: { canonical: "/solutions" },
-};
+  path: "/solutions",
+});
 
 const industries = [
   {

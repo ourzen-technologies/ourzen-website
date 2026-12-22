@@ -15,12 +15,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
   title: "OURZEN POS — Billing, Orders & Multi-Branch Point of Sale",
   description:
     "OURZEN POS helps retail stores and restaurants manage fast billing, orders, invoices, and real-time operational visibility.",
-  alternates: { canonical: "/products/pos" },
-};
+  path: "/products/pos",
+});
 
 const features = [
   {

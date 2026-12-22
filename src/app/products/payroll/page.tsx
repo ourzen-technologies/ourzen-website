@@ -15,12 +15,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
   title: "OURZEN Payroll — Employee Records, Attendance & Automated Payslips",
   description:
     "OURZEN Payroll simplifies employee records, attendance tracking, salary structures, payroll runs, and PDF payslip generation.",
-  alternates: { canonical: "/products/payroll" },
-};
+  path: "/products/payroll",
+});
 
 const features = [
   {

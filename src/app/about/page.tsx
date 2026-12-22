@@ -7,12 +7,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Card } from "@/components/ui/card";
 
-export const metadata: Metadata = {
-  title: "About Us — Mission, Vision & Divisions | OURZEN Technologies",
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "About Us — Mission, Vision & Divisions",
   description:
     "OURZEN Technologies combines custom software engineering services with our own SaaS products—OURZEN POS and OURZEN Payroll.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (
